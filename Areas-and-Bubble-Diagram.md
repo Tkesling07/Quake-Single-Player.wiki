@@ -81,4 +81,6 @@ This is going to be the final section of the map. There will be a final fight se
 
 # Bubble Diagram
 
+To better understand how the different sections of the level interacted with each other, I made a bubble diagram.
+
 ![](https://github.com/Tkesling07/Quake-Single-Player/blob/a07d92cafdfb8d2dce518175ae2cb8bc061ffb52/BubbleDiagramQuake.PNG)
