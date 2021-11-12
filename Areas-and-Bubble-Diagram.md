@@ -80,3 +80,5 @@ This is the final part of the map, near the start of the manor. The player has t
 This is going to be the final section of the map. There will be a final fight section with a lot of creatures to the end of the level. The player can find some pickups sprinkled around but will also have to deal with a lot of moving enemies. 
 
 # Bubble Diagram
+
+![](https://github.com/Tkesling07/Quake-Single-Player/blob/a07d92cafdfb8d2dce518175ae2cb8bc061ffb52/BubbleDiagramQuake.PNG)
