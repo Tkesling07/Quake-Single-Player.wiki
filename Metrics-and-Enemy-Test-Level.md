@@ -19,4 +19,10 @@ For testing out the metrics and measurements of my level, I decided to make a te
 * Short hallway / small room length: 352 Quake Units
 * Long hallway / big room length: 608 Quake Units
 
-Screenshots
+### Screenshots
+
+![](https://github.com/Tkesling07/Quake-Single-Player/blob/248e667b247bba1294ca4a67af2571f8e7161c6a/Photos/metrics1.PNG)
+
+![](https://github.com/Tkesling07/Quake-Single-Player/blob/248e667b247bba1294ca4a67af2571f8e7161c6a/Photos/metrics2.PNG)
+
+![](https://github.com/Tkesling07/Quake-Single-Player/blob/248e667b247bba1294ca4a67af2571f8e7161c6a/Photos/metrics3.PNG)
