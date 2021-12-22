@@ -2,4 +2,4 @@ This wiki page marks the finished Quake level. The final version is now uploaded
 
 [Youtube Video](https://youtu.be/YnVJy6X2cD8) 
 
-[Releases tab](https://github.com/Tkesling07/Quake-Single-Player/releases/new)
+[Releases tab](https://github.com/Tkesling07/Quake-Single-Player/releases/tag/v1.0.0)
