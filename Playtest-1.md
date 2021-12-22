@@ -1,7 +1,3 @@
-Add some general text explaining that you are playtesting to illuminate where to iterate and using a feedback form to gauge progress.
-Create a data visualization (Links to an external site.) and post the image in your journal. Briefly summarize your data, comparing last week's to this week.
-Add a Key takeaways subheading. List them out with bullets. You can list good and bad things!
-Add an Iteration ideas subheading. In it, describe briefly how you could change the map to respond to the feedback. What do you think the biggest priorities are? You don't have to do all this, but it's still good to show you can come up with these types of iteration ideas.
 
 To be able to better gauge feedback for my level, I decided to create and implement a form during playtesting sessions. This allows me to not only have feedback in a easily accessible manner, but also allows me to focus on certain aspects for that specific version of the map. 
 
